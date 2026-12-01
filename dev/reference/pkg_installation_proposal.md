@@ -735,7 +735,7 @@ pdi
 pdi <- new_pkg_installation_proposal(
   "r-lib/pkgdepends",
   config = list(library = tempfile()))
-#> ℹ Creating library directory: /tmp/Rtmpz4EjCM/file1e9b662bf298
+#> ℹ Creating library directory: /tmp/Rtmp7mtbVS/file237480b7148
 pdi
 #> <pkg_installation_proposal>
 #> + refs:
@@ -749,7 +749,7 @@ pdi <- new_pkg_installation_proposal(
   "pak",
   config = list(library = tempfile())
 )
-#> ℹ Creating library directory: /tmp/Rtmpz4EjCM/file1e9b6c2a5dc2
+#> ℹ Creating library directory: /tmp/Rtmp7mtbVS/file23741a087646
 pdi$get_config()
 #> # pkg config
 #> ## build_vignettes
@@ -766,7 +766,7 @@ pdi$get_config()
 #> 
 #> ## metadata_cache_dir
 #> <default>
-#> [1] "/tmp/Rtmpz4EjCM/file1e9b49663055"
+#> [1] "/tmp/Rtmp7mtbVS/file23746f0a0f43"
 #> 
 #> ## configure_args
 #> <default>
@@ -787,11 +787,11 @@ pdi$get_config()
 #> 
 #> ## cache_dir
 #> <default>
-#> [1] "/tmp/Rtmpz4EjCM/file1e9b26a43393"
+#> [1] "/tmp/Rtmp7mtbVS/file23745c4079f6"
 #> 
 #> ## library
 #> <set>
-#> [1] "/tmp/Rtmpz4EjCM/file1e9b6c2a5dc2"
+#> [1] "/tmp/Rtmp7mtbVS/file23741a087646"
 #> 
 #> ## ignore_dev_library
 #> <default>
@@ -878,7 +878,7 @@ pdi <- new_pkg_installation_proposal(
   "r-lib/pkgdepends",
   config = list(library = tempfile())
 )
-#> ℹ Creating library directory: /tmp/Rtmpz4EjCM/file1e9b5cf735c1
+#> ℹ Creating library directory: /tmp/Rtmp7mtbVS/file23744f2e5e0b
 pdi$get_solve_policy()
 #> [1] "lazy"
 pdi$set_solve_policy("upgrade")
@@ -888,7 +888,7 @@ pdi <- new_pkg_installation_proposal(
   "r-lib/pkgdepends",
   config = list(library = tempfile())
 )
-#> ℹ Creating library directory: /tmp/Rtmpz4EjCM/file1e9b43130174
+#> ℹ Creating library directory: /tmp/Rtmp7mtbVS/file237453b51c1f
 pdi$get_solve_policy()
 #> [1] "lazy"
 pdi$set_solve_policy("upgrade")
@@ -899,7 +899,7 @@ pdi <- new_pkg_installation_proposal(
   "pak",
   config = list(library = tempfile())
 )
-#> ℹ Creating library directory: /tmp/Rtmpz4EjCM/file1e9b35af3758
+#> ℹ Creating library directory: /tmp/Rtmp7mtbVS/file23741e3854e0
 pdi
 #> <pkg_installation_proposal>
 #> + refs:

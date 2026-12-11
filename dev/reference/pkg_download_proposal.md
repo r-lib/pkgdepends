@@ -360,7 +360,7 @@ pdl$get_config()
 #> 
 #> ## metadata_cache_dir
 #> <default>
-#> [1] "/tmp/RtmpU0ph05/file20a83a708d31"
+#> [1] "/tmp/Rtmp2sE8GP/file20fb6feb1536"
 #> 
 #> ## configure_args
 #> <default>
@@ -381,11 +381,11 @@ pdl$get_config()
 #> 
 #> ## cache_dir
 #> <default>
-#> [1] "/tmp/RtmpU0ph05/file20a85c31232f"
+#> [1] "/tmp/Rtmp2sE8GP/file20fb5c01ff1f"
 #> 
 #> ## library
 #> <set>
-#> [1] "/tmp/RtmpU0ph05/file20a876b2f12b"
+#> [1] "/tmp/Rtmp2sE8GP/file20fb33933375"
 #> 
 #> ## ignore_dev_library
 #> <default>
@@ -514,32 +514,32 @@ pdl$resolve()
 pdl$download()
 #> ℹ Getting 13 pkgs (4.13 MB) and 17 pkgs with unknown sizes
 #> ✔ Got callr 3.8.0 (source) (113.26 kB)
-#> ✔ Got curl 8.2.0 (source) (733.72 kB)
 #> ✔ Got filelock 1.0.3 (source) (15.44 kB)
-#> ✔ Got desc 1.4.3 (source) (80.07 kB)
-#> ✔ Got cli 3.6.6 (source) (644.13 kB)
-#> ✔ Got otel 0.3.0 (source) (81.53 kB)
-#> ✔ Got pkgbuild 1.4.8 (source) (51.30 kB)
 #> ✔ Got filelock 1.0.3 (x86_64-pc-linux-gnu-ubuntu-26.04) (29.61 kB)
-#> ✔ Got ps 1.9.3 (source) (172.43 kB)
-#> ✔ Got jsonlite 2.0.0 (source) (1.06 MB)
-#> ✔ Got processx 3.10.0 (source) (204.15 kB)
-#> ✔ Got R6 2.6.1 (source) (64.51 kB)
+#> ✔ Got desc 1.4.3 (source) (80.07 kB)
 #> ✔ Got lpSolve 5.6.23 (x86_64-pc-linux-gnu-ubuntu-26.04) (381.31 kB)
 #> ✔ Got desc 1.4.3 (x86_64-pc-linux-gnu-ubuntu-26.04) (341.10 kB)
-#> ✔ Got lpSolve 5.6.23 (source) (467.59 kB)
+#> ✔ Got curl 8.2.0 (source) (733.72 kB)
 #> ✔ Got callr 3.8.0 (x86_64-pc-linux-gnu-ubuntu-26.04) (480.38 kB)
 #> ✔ Got otel 0.3.0 (x86_64-pc-linux-gnu-ubuntu-26.04) (302.18 kB)
 #> ✔ Got pkgbuild 1.4.8 (x86_64-pc-linux-gnu-ubuntu-26.04) (212.76 kB)
-#> ✔ Got zip 3.0.2 (source) (446.55 kB)
-#> ✔ Got jsonlite 2.0.0 (x86_64-pc-linux-gnu-ubuntu-26.04) (1.09 MB)
+#> ✔ Got cli 3.6.6 (source) (644.13 kB)
 #> ✔ Got R6 2.6.1 (x86_64-pc-linux-gnu-ubuntu-26.04) (90.04 kB)
 #> ✔ Got processx 3.10.0 (x86_64-pc-linux-gnu-ubuntu-26.04) (425.99 kB)
-#> ✔ Got ps 1.9.3 (x86_64-pc-linux-gnu-ubuntu-26.04) (516.61 kB)
-#> ✔ Got tstoml 0.0.0.9000 (source) (176.46 kB)
+#> ✔ Got pkgbuild 1.4.8 (source) (51.30 kB)
+#> ✔ Got otel 0.3.0 (source) (81.53 kB)
 #> ✔ Got curl 8.2.0 (x86_64-pc-linux-gnu-ubuntu-26.04) (800.41 kB)
-#> ✔ Got zip 3.0.2 (x86_64-pc-linux-gnu-ubuntu-26.04) (991.99 kB)
+#> ✔ Got ps 1.9.3 (x86_64-pc-linux-gnu-ubuntu-26.04) (516.61 kB)
+#> ✔ Got lpSolve 5.6.23 (source) (467.59 kB)
+#> ✔ Got ps 1.9.3 (source) (172.43 kB)
+#> ✔ Got processx 3.10.0 (source) (204.15 kB)
 #> ✔ Got cli 3.6.6 (x86_64-pc-linux-gnu-ubuntu-26.04) (1.35 MB)
+#> ✔ Got jsonlite 2.0.0 (x86_64-pc-linux-gnu-ubuntu-26.04) (1.09 MB)
+#> ✔ Got jsonlite 2.0.0 (source) (1.06 MB)
+#> ✔ Got R6 2.6.1 (source) (64.51 kB)
+#> ✔ Got zip 3.0.2 (source) (446.55 kB)
+#> ✔ Got zip 3.0.2 (x86_64-pc-linux-gnu-ubuntu-26.04) (991.99 kB)
+#> ✔ Got tstoml 0.0.0.9000 (source) (176.46 kB)
 #> ✔ Got tsitter 0.2.0.9000 (source) (394.09 kB)
 #> ✔ Got pkgcache 2.2.5.9000 (source) (472.13 kB)
 #> ✔ Got pkgdepends 0.9.1.9000 (source) (1.77 MB)
@@ -569,24 +569,24 @@ pdl <- new_pkg_download_proposal("pkgload")
 pdl$resolve()
 pdl$download()
 #> ℹ Getting 6 pkgs (2.64 MB) and 14 pkgs with unknown sizes, 8 (1.41 MB) cached
-#> ✔ Got glue 1.8.1 (source) (129.79 kB)
 #> ✔ Got lifecycle 1.0.5 (source) (107.14 kB)
-#> ✔ Got fs 2.1.0 (source) (1.47 MB)
-#> ✔ Cached copy of callr 3.8.0 (x86_64-pc-linux-gnu-ubuntu-26.04) is the latest build
-#> ✔ Cached copy of cli 3.6.6 (x86_64-pc-linux-gnu-ubuntu-26.04) is the latest build
+#> ✔ Got glue 1.8.1 (source) (129.79 kB)
 #> ✔ Cached copy of desc 1.4.3 (x86_64-pc-linux-gnu-ubuntu-26.04) is the latest build
 #> ✔ Got pkgload 1.5.3 (source) (89.07 kB)
 #> ✔ Got rprojroot 2.1.1 (source) (59.90 kB)
+#> ✔ Cached copy of callr 3.8.0 (x86_64-pc-linux-gnu-ubuntu-26.04) is the latest build
+#> ✔ Cached copy of cli 3.6.6 (x86_64-pc-linux-gnu-ubuntu-26.04) is the latest build
+#> ✔ Got glue 1.8.1 (x86_64-pc-linux-gnu-ubuntu-26.04) (178.61 kB)
 #> ✔ Cached copy of otel 0.3.0 (x86_64-pc-linux-gnu-ubuntu-26.04) is the latest build
+#> ✔ Got fs 2.1.0 (x86_64-pc-linux-gnu-ubuntu-26.04) (246.52 kB)
+#> ✔ Got lifecycle 1.0.5 (x86_64-pc-linux-gnu-ubuntu-26.04) (135.29 kB)
 #> ✔ Cached copy of pkgbuild 1.4.8 (x86_64-pc-linux-gnu-ubuntu-26.04) is the latest build
 #> ✔ Cached copy of processx 3.10.0 (x86_64-pc-linux-gnu-ubuntu-26.04) is the latest build
 #> ✔ Cached copy of ps 1.9.3 (x86_64-pc-linux-gnu-ubuntu-26.04) is the latest build
-#> ✔ Got fs 2.1.0 (x86_64-pc-linux-gnu-ubuntu-26.04) (246.52 kB)
-#> ✔ Got glue 1.8.1 (x86_64-pc-linux-gnu-ubuntu-26.04) (178.61 kB)
-#> ✔ Got lifecycle 1.0.5 (x86_64-pc-linux-gnu-ubuntu-26.04) (135.29 kB)
+#> ✔ Got fs 2.1.0 (source) (1.47 MB)
 #> ✔ Cached copy of R6 2.6.1 (x86_64-pc-linux-gnu-ubuntu-26.04) is the latest build
-#> ✔ Got pkgload 1.5.3 (x86_64-pc-linux-gnu-ubuntu-26.04) (227.86 kB)
 #> ✔ Got rprojroot 2.1.1 (x86_64-pc-linux-gnu-ubuntu-26.04) (117.17 kB)
+#> ✔ Got pkgload 1.5.3 (x86_64-pc-linux-gnu-ubuntu-26.04) (227.86 kB)
 #> ✔ Got rlang 1.3.0 (source) (784.08 kB)
 #> ✔ Got rlang 1.3.0 (x86_64-pc-linux-gnu-ubuntu-26.04) (1.62 MB)
 pdl$get_downloads()
@@ -634,18 +634,18 @@ pdl$download()
 #> ✔ Cached copy of tsitter 0.2.0.9000 (source) is the latest build
 #> ✔ Cached copy of tstoml 0.0.0.9000 (source) is the latest build
 #> ✔ Cached copy of cli 3.6.6 (x86_64-pc-linux-gnu-ubuntu-26.04) is the latest build
-#> ✔ Cached copy of desc 1.4.3 (x86_64-pc-linux-gnu-ubuntu-26.04) is the latest build
+#> ✔ Cached copy of jsonlite 2.0.0 (x86_64-pc-linux-gnu-ubuntu-26.04) is the latest build
+#> ✔ Cached copy of callr 3.8.0 (x86_64-pc-linux-gnu-ubuntu-26.04) is the latest build
 #> ✔ Cached copy of curl 8.2.0 (x86_64-pc-linux-gnu-ubuntu-26.04) is the latest build
+#> ✔ Cached copy of desc 1.4.3 (x86_64-pc-linux-gnu-ubuntu-26.04) is the latest build
 #> ✔ Cached copy of filelock 1.0.3 (x86_64-pc-linux-gnu-ubuntu-26.04) is the latest build
 #> ✔ Cached copy of lpSolve 5.6.23 (x86_64-pc-linux-gnu-ubuntu-26.04) is the latest build
 #> ✔ Cached copy of otel 0.3.0 (x86_64-pc-linux-gnu-ubuntu-26.04) is the latest build
 #> ✔ Cached copy of pkgbuild 1.4.8 (x86_64-pc-linux-gnu-ubuntu-26.04) is the latest build
-#> ✔ Cached copy of jsonlite 2.0.0 (x86_64-pc-linux-gnu-ubuntu-26.04) is the latest build
 #> ✔ Cached copy of processx 3.10.0 (x86_64-pc-linux-gnu-ubuntu-26.04) is the latest build
 #> ✔ Cached copy of ps 1.9.3 (x86_64-pc-linux-gnu-ubuntu-26.04) is the latest build
 #> ✔ Cached copy of R6 2.6.1 (x86_64-pc-linux-gnu-ubuntu-26.04) is the latest build
 #> ✔ Cached copy of zip 3.0.2 (x86_64-pc-linux-gnu-ubuntu-26.04) is the latest build
-#> ✔ Cached copy of callr 3.8.0 (x86_64-pc-linux-gnu-ubuntu-26.04) is the latest build
 pdl
 #> <pkg_download_proposal>
 #> + refs:

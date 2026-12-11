@@ -446,7 +446,7 @@ pd$get_config()
 #> 
 #> ## metadata_cache_dir
 #> <default>
-#> [1] "/tmp/RtmpU0ph05/file20a82e8df69"
+#> [1] "/tmp/Rtmp2sE8GP/file20fb99fa8ec"
 #> 
 #> ## configure_args
 #> <default>
@@ -467,11 +467,11 @@ pd$get_config()
 #> 
 #> ## cache_dir
 #> <default>
-#> [1] "/tmp/RtmpU0ph05/file20a85c31232f"
+#> [1] "/tmp/Rtmp2sE8GP/file20fb5c01ff1f"
 #> 
 #> ## library
 #> <set>
-#> [1] "/tmp/RtmpU0ph05/file20a827886fb"
+#> [1] "/tmp/Rtmp2sE8GP/file20fb3e22659"
 #> 
 #> ## ignore_dev_library
 #> <default>

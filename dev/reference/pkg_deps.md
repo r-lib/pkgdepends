@@ -446,7 +446,7 @@ pd$get_config()
 #> 
 #> ## metadata_cache_dir
 #> <default>
-#> [1] "/tmp/Rtmp7mtbVS/file2374dc3735e"
+#> [1] "/tmp/RtmpU0ph05/file20a82e8df69"
 #> 
 #> ## configure_args
 #> <default>
@@ -467,11 +467,11 @@ pd$get_config()
 #> 
 #> ## cache_dir
 #> <default>
-#> [1] "/tmp/Rtmp7mtbVS/file23745c4079f6"
+#> [1] "/tmp/RtmpU0ph05/file20a85c31232f"
 #> 
 #> ## library
 #> <set>
-#> [1] "/tmp/Rtmp7mtbVS/file23744fc86154"
+#> [1] "/tmp/RtmpU0ph05/file20a827886fb"
 #> 
 #> ## ignore_dev_library
 #> <default>
@@ -558,7 +558,7 @@ pd$get_config()
 pd <- new_pkg_deps("pak")
 pd$resolve()
 #> 
-#> ✔ Updated metadata database: 4.59 MB in 3 files.
+#> ✔ Updated metadata database: 4.58 MB in 3 files.
 #> 
 #> ℹ Updating metadata database
 #> ✔ Updating metadata database ... done

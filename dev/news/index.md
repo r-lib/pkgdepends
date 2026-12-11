@@ -2,6 +2,10 @@
 
 ## pkgdepends (development version)
 
+- pkgdepends can now install a package over a dangling symlink in the
+  library, e.g. in an renv library whose cache entry was removed
+  ([\#493](https://github.com/r-lib/pkgdepends/issues/493)).
+
 - pkgdepends now recognizes installed packages again on R builds with a
   custom binary package type, e.g. current R-devel (4.7.0) on macOS
   (<https://github.com/r-lib/pak/issues/926>).

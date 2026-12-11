@@ -66,6 +66,7 @@ subdirectory
 submodule
 submodules
 svglite
+symlink
 testthat
 tibbles
 uncompress

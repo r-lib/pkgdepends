@@ -450,6 +450,13 @@ is_windows <- function() {
   identical(tolower(Sys.info()[["sysname"]]), "windows")
 }
 
+# TRUE for symlinks, including dangling ones, for which file.exists()
+# is FALSE. Sys.readlink() returns "" for non-links and NA on error.
+is_symlink <- function(path) {
+  lnk <- Sys.readlink(path)
+  !is.na(lnk) & nzchar(lnk)
+}
+
 # used in coverage condition
 
 is_linux <- function() {

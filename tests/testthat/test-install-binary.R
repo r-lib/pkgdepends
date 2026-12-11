@@ -105,6 +105,51 @@ test_that("install_extracted_binary, add_metadata", {
   }
 })
 
+test_that("install_extracted_binary over a dangling symlink", {
+  # https://github.com/r-lib/pkgdepends/issues/493
+  skip_on_os("windows")
+  skip_on_cran()
+  pkg <- binary_test_package("foo")
+  type <- detect_package_archive_type(pkg)
+  pkg_cache <- withr::local_tempdir()
+
+  p <- if (type == "zip") {
+    make_unzip_process(pkg, exdir = pkg_cache)
+  } else {
+    make_untar_process(pkg, exdir = pkg_cache)
+  }
+  p$wait(50000)
+  p$kill()
+
+  lib <- withr::local_tempdir()
+  mkdirp(lib_cache <- file.path(lib, "_cache"))
+  file.symlink(file.path(lib, "nowhere"), file.path(lib, "foo"))
+  expect_false(file.exists(file.path(lib, "foo")))
+  expect_true(is_symlink(file.path(lib, "foo")))
+
+  install_extracted_binary(
+    basename(pkg),
+    lib_cache,
+    pkg_cache,
+    lib,
+    metadata = c(Foo = "bar")
+  )
+
+  expect_false(is_symlink(file.path(lib, "foo")))
+  expect_true(file.exists(file.path(lib, "foo", "DESCRIPTION")))
+  expect_equal(desc::desc_get_field("Foo", file = file.path(lib, "foo")), "bar")
+})
+
+test_that("is_symlink", {
+  skip_on_os("windows")
+  tmp <- withr::local_tempdir()
+  dir.create(file.path(tmp, "dir"))
+  file.symlink(file.path(tmp, "nowhere"), file.path(tmp, "dangling"))
+  file.symlink(file.path(tmp, "dir"), file.path(tmp, "link"))
+  paths <- file.path(tmp, c("dir", "dangling", "link", "missing"))
+  expect_equal(is_symlink(paths), c(FALSE, TRUE, TRUE, FALSE))
+})
+
 test_that("add_metadata error", {
   tmp <- withr::local_tempdir()
   expect_snapshot(

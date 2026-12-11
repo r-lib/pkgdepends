@@ -25,7 +25,10 @@ install_extracted_binary <- function(
   }
 
   installed_path <- file.path(lib, pkg_name)
-  if (file.exists(installed_path)) {
+  # file.exists() is FALSE for a dangling symlink, e.g. a package in an
+  # renv library that links to a removed renv cache entry. We still need
+  # to remove the link, otherwise we cannot move the new package there.
+  if (file.exists(installed_path) || is_symlink(installed_path)) {
     if (is_windows()) {
       # First move the existing library (which still works even if a process has
       # the DLL open), then try to delete it, which may fail if another process
